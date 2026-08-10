@@ -107,7 +107,7 @@ img {
 .logo {
     fill: var(--text-primary);
     width: auto;
-    height: 30px;
+    height: 28px;
 }
 
 .global-title {
@@ -284,6 +284,17 @@ img {
     gap: 20px;
 }
 
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-link:hover .card-tag {
+    color: var(--text-primary);
+    /*text-decoration: none; !*not required because card-tag is set to display:inline-block;*!*/
+}
+
 .card {
     background: var(--card-bg);
     border-radius: 28px;
@@ -294,11 +305,10 @@ img {
     min-height: 420px;
     border: 1px solid rgba(255, 255, 255, 0.05);
     transition: transform 0.3s ease;
-    max-width: 555px;
 }
 
 .card:hover {
-    transform: scale(1.01);
+    transform: scale(1.03);
 }
 
 .card-tag {
@@ -308,6 +318,7 @@ img {
     color: var(--text-secondary);
     letter-spacing: 0.08em;
     margin-bottom: 8px;
+    display: inline-block;
 }
 
 .card-title {
@@ -379,6 +390,10 @@ img {
  6. RESPONSIVE BREAKPOINTS
  ------------------------------------------------------------- */
 @media (max-width: 768px) {
+    .nav-list {
+        display: none;
+    }
+
     .hero-title {
         font-size: 48px;
     }
@@ -391,8 +406,8 @@ img {
         grid-template-columns: 1fr;
     }
 
-    .nav-list {
-        display: none;
+    .card{
+        max-width: 555px;
     }
 
     /* Simplified mobile nav toggle point */
