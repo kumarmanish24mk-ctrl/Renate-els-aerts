@@ -10,7 +10,7 @@
     --accent-blue-hover: #0077ed;
     --nav-bg: rgba(22, 22, 23, 0.8);
     --card-bg: #1d1d1f;
-    --border-color: rgba(255, 255, 255, 0.15);
+    --border-color: rgba(255, 255, 255, 0.12);
     --font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text",
     "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
@@ -33,10 +33,18 @@ body {
 a {
     color: var(--accent-blue);
     text-decoration: none;
+    transition: color 0.2s ease;
 }
 
 a:hover {
     text-decoration: underline;
+}
+
+/* Global focus state for keyboard accessibility */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent-blue);
+    outline-offset: 4px;
 }
 
 img {
@@ -72,14 +80,36 @@ img {
     font-size: 12px;
 }
 
+.logo-home-link {
+    color: var(--text-primary);
+    text-decoration: none;
+}
+
+.home-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo {
+    width: auto;
+    height: 24px;
+    object-fit: contain;
+}
+
+.global-title {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    display: inline-block;
+}
+
 .nav-list {
     display: flex;
     align-items: center;
     list-style: none;
     gap: 32px;
-    margin: 0;
-    padding: 0;
-    flex: 0 0 auto;
 }
 
 .nav-link {
@@ -93,87 +123,53 @@ img {
     text-decoration: none;
 }
 
-.logo-home-link {
-    color: var(--text-primary);
+.nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    z-index: 10000;
 }
 
-.home-logo {
-    display: flex;
-    align-items: center; /* vertically centered */
-    gap: 5px; /* space between logo and title */
-    flex: 0 0 auto; /* don't stretch */
-}
-
-.logo {
-    fill: var(--text-primary);
-    width: auto;
-    height: 28px;
-}
-
-.global-title {
-    margin: 0;
-    font-size: 24px;
-    font-weight: 600;
-    line-height: 1;
-    white-space: nowrap; /* prevent wrapping next to logo */
-    overflow: hidden;
+.hamburger-line {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background-color: var(--text-primary);
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 /* -------------------------------------------------------------
  3. HERO SECTION
  ------------------------------------------------------------- */
 .hero {
-    padding-top: 100px;
+    padding-top: 110px;
     padding-bottom: 60px;
     text-align: center;
 }
 
 .hero-eyebrow {
-    font-size: 21px;
+    font-size: 14px;
     font-weight: 600;
-    color: #f5f5f7;
-    margin-bottom: 6px;
+    color: var(--text-secondary);
+    letter-spacing: 0.12em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
 }
 
 .hero-title {
-    font-size: 80px;
+    font-size: clamp(40px, 8vw, 72px);
     line-height: 1.05;
     font-weight: 700;
     letter-spacing: -0.015em;
-    margin-bottom: 12px;
+    margin-bottom: 32px;
     background: linear-gradient(180deg, #ffffff 0%, #a1a1a6 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-}
-
-.hero-subtitle {
-    font-size: 15px;
-    font-weight: 400;
-    color: var(--text-secondary);
-    max-width: 600px;
-    margin: 0 auto 24px;
-}
-
-.fade-edge {
-    display: inline-block;
-    width: auto;            /* adjust */
-    height: 475px;           /* adjust */
-    background-size: cover;
-    background-position: center;
-    /* mask for modern browsers */
-    -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
-    mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
-    -webkit-mask-size: 100% 100%;
-    mask-size: 100% 100%;
-}
-
-.hero-cta {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
-    margin-bottom: 40px;
-    font-size: 19px;
 }
 
 .hero-media {
@@ -182,85 +178,52 @@ img {
     padding: 0 20px;
 }
 
-.mockup-text {
-    color: var(--text-secondary);
-    font-size: 18px;
-}
-/*####################################################################################################################################*/
-/*####################################################################################################################################*/
-/* Make the mockup a horizontal flex container */
 .hero-mockup {
     display: flex;
     flex-direction: row;
-    align-items: center;           /* vertical centering */
+    align-items: center;
     justify-content: space-between;
-    gap: 28px;
+    gap: 32px;
     width: 100%;
-    max-width: 980px;
-    height: 480px;
-    padding: 28px;                 /* inner spacing so text doesn't touch border */
-    box-sizing: border-box;
     background: radial-gradient(circle at center, #1f232a 0%, #050505 100%);
     border: 1px solid var(--border-color);
     border-radius: 24px;
-    box-shadow: 0 20px 80px rgba(0,0,0,0.8);
-    overflow: visible;
+    padding: 36px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.8);
 }
 
-/* Left column: text block */
 .mockup-content {
-    flex: 1 1 48%;                 /* take available space, allow shrinking */
-    min-width: 0;                  /* allow text to truncate if needed */
-    color: var(--text-secondary);
+    flex: 1 1 50%;
+    text-align: left;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    gap: 12px;
+    gap: 16px;
 }
 
-/* Reuse hero-subtitle styling but allow it to fill the column */
-.mockup-subtitle {
-    margin: 0;
-    font-size: 20px;
+.mockup-text {
+    font-size: 16px;
     line-height: 1.5;
-    max-width: none;               /* let the column control width */
     color: var(--text-secondary);
-    overflow-wrap: break-word;
-    font-weight: 600;
-    margin-bottom: 12px;
+    font-weight: 400;
 }
 
-/* Right column: image container */
 .mockup-media {
-    flex: 0 0 auto;                /* do not grow; keep image intrinsic size */
+    flex: 1 1 50%;
     display: flex;
-    align-items: center;
     justify-content: center;
-    max-width: 48%;
-    height: 100%;
-    box-sizing: border-box;
 }
 
-/* Image sizing and fade mask */
 .main-image {
-    display: block;
     width: 100%;
-    height: 100%;
-    object-fit: cover;             /* crop to fill container while preserving aspect */
-    border-radius: 12px;
-    -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
-    mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 40%, rgba(0,0,0,0) 100%);
-    -webkit-mask-size: 100% 100%;
-    mask-size: 100% 100%;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.6) inset;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
 }
 
-/* Small tweaks for very long titles or text */
-.mockup-content h1, .mockup-content h2, .mockup-content p {
-    min-width: 0;
+.fade-edge {
+    -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
 }
-/*####################################################################################################################################*/
-/*####################################################################################################################################*/
 
 /* -------------------------------------------------------------
  4. FEATURE GRID SECTION
@@ -272,7 +235,7 @@ img {
 }
 
 .section-heading {
-    font-size: 48px;
+    font-size: clamp(32px, 5vw, 48px);
     font-weight: 600;
     letter-spacing: -0.003em;
     margin-bottom: 40px;
@@ -281,7 +244,8 @@ img {
 .grid-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 24px;
+    justify-items: center;
 }
 
 .card-link {
@@ -290,25 +254,22 @@ img {
     display: block;
 }
 
-.card-link:hover .card-tag {
-    color: var(--text-primary);
-    /*text-decoration: none; !*not required because card-tag is set to display:inline-block;*!*/
-}
-
 .card {
     background: var(--card-bg);
-    border-radius: 28px;
-    padding: 40px;
-    display: flex;
+    border-radius: 24px;
+    padding: 28px;
+    display: inline-flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 420px;
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    transition: transform 0.3s ease;
+    gap: 20px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
-.card:hover {
-    transform: scale(1.03);
+.card-link:hover .card {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
 }
 
 .card-tag {
@@ -317,20 +278,19 @@ img {
     font-weight: 600;
     color: var(--text-secondary);
     letter-spacing: 0.08em;
-    margin-bottom: 8px;
+    transition: color 0.2s ease;
     display: inline-block;
 }
 
-.card-title {
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 1.125;
-    margin-bottom: 12px;
+.card-link:hover .card-tag {
+    color: var(--text-primary);
 }
 
-.card-desc {
-    color: var(--text-secondary);
-    font-size: 17px;
+.card-image {
+    width: auto;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
 }
 
 /* -------------------------------------------------------------
@@ -340,8 +300,8 @@ img {
     background: var(--bg-secondary);
     color: var(--text-secondary);
     font-size: 12px;
-    line-height: 1.33337;
-    padding: 30px 22px 50px;
+    line-height: 1.4;
+    padding: 40px 22px 60px;
     border-top: 1px solid var(--border-color);
     margin-top: 100px;
 }
@@ -351,23 +311,18 @@ img {
     margin: 0 auto;
 }
 
-.footer-disclaimer {
-    padding-top: 15px;
-    margin-top: 20px;
-}
-
 .footer-links {
     display: flex;
     justify-content: space-between;
     border-bottom: 1px solid var(--border-color);
-    padding-bottom: 15px;
-    margin-bottom: 20px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
 }
 
 .footer-col-title {
     color: var(--text-primary);
     font-weight: 600;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
 }
 
 .footer-col ul {
@@ -386,38 +341,67 @@ img {
     color: var(--text-primary);
 }
 
+.footer-disclaimer {
+    color: var(--text-secondary);
+}
+
 /* -------------------------------------------------------------
  6. RESPONSIVE BREAKPOINTS
  ------------------------------------------------------------- */
 @media (max-width: 768px) {
+    .nav-toggle {
+        display: flex;
+    }
+
     .nav-list {
-        display: none;
+        position: fixed;
+        top: 50px;
+        left: 0;
+        width: 100%;
+        height: calc(100vh - 50px);
+        background-color: var(--bg-primary);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 40px 24px;
+        gap: 24px;
+        font-size: 20px;
+
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
     }
 
-    .hero-title {
-        font-size: 48px;
+    .nav-list.is-active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
     }
 
-    .hero-subtitle {
-        font-size: 10px;
+    .nav-toggle.is-active .hamburger-line:nth-child(1) {
+        transform: translateY(3.5px) rotate(45deg);
+    }
+
+    .nav-toggle.is-active .hamburger-line:nth-child(2) {
+        transform: translateY(-3.5px) rotate(-45deg);
+    }
+
+    .hero-mockup {
+        flex-direction: column;
+        padding: 24px;
     }
 
     .grid-container {
         grid-template-columns: 1fr;
     }
 
-    .card{
-        max-width: 555px;
-    }
-
-    /* Simplified mobile nav toggle point */
     .footer-links {
         flex-direction: column;
-        gap: 20px;
+        gap: 24px;
     }
 }
 
-@media (max-width: 362px) {
+@media (max-width: 380px) {
     .global-title {
         display: none;
     }

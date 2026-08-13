@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renate-els-aerts.be/sitemap.xml
