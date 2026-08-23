@@ -182,15 +182,6 @@ a.lang-option:hover,
     user-select: none;
 }
 
-/* Mobile Dropdown Styling */
-@media (max-width: 768px) {
-    .lang-switch {
-        padding: 12px 16px;
-        font-size: 18px;
-        justify-content: center;
-    }
-}
-
 /* -------------------------------------------------------------
  3. ANNOUNCEMENT BANNER
  ------------------------------------------------------------- */
@@ -347,6 +338,12 @@ a.lang-option:hover,
 
     .nav-toggle.is-active .hamburger-line:nth-child(2) {
         transform: translateY(-3.5px) rotate(-45deg);
+    }
+
+    .lang-switch {
+        padding: 12px 16px;
+        font-size: 18px;
+        justify-content: center;
     }
 
     .announcement-banner {
