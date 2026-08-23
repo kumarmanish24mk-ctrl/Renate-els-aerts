@@ -1,65 +1,169 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>About - Renate Els Aerts</title>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>About Els | Renate Els Aerts</title>
+    <meta name="description" content="Biography and exhibition overview of visual artist Renate Els Aerts."/>
+    <link rel="canonical" href="https://renate-els-aerts.be/en/about.html"/>
+
+    <link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/about.html"/>
+    <link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/over.html"/>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VisualArtist",
+            "inLanguage": "en",
+            "name": "Renate Els Aerts",
+            "url": "https://renate-els-aerts.be",
+            "sameAs": [
+                "https://www.facebook.com/people/Els-Renate-Aerts/100063697140653"
+            ],
+            "jobTitle": "Visual Artist",
+            "knowsAbout": ["Sculptures", "Installations", "Performance Art", "Paintings"]
+        }
+    </script>
+
+    <meta property="og:title" content="About Els — Renate Els Aerts"/>
+    <meta property="og:description" content="Biography and artistic journey of Renate Els Aerts."/>
+    <meta property="og:image" content="https://renate-els-aerts.be/images/small-39.jpg"/>
+    <meta property="og:url" content="https://renate-els-aerts.be/en/about.html"/>
+
+    <link rel="stylesheet" href="../css/main.css"/>
+    <link rel="stylesheet" href="../css/about.css"/>
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
-<!-- Global Navigation Bar -->
+
 <nav class="global-nav">
     <div class="nav-container">
-        <a href="/en/index.html" class="logo-home-link" aria-label="Home">
+        <a href="index.html" class="logo-home-link" aria-label="Renate Els Aerts Home">
             <div class="home-logo">
-
-                <img
-                        class="logo"
-                        src="images/Rectangle 1 + chinees embleem één.png"
-                        alt="Logo"
-                />
-
-                <p class="global-title">Renate Els Aerts</p>
+                <img class="logo" src="../images/renate-els-aerts-logo-chinese-emblem-unite.png" alt="Renate Els Aerts Emblem" width="1279" height="631"/>
+                <span class="global-title">Renate Els Aerts</span>
             </div>
         </a>
-        <ul class="nav-list">
-            <li><a href="/en/index.html" class="nav-link">Home</a></li>
-            <li><a href="/en/about.html" class="nav-link">About</a></li>
-            <li><a href="/en/videos.html" class="nav-link">Videos</a></li>
-            <li><a href="#" class="nav-link">Facebook</a></li>
-            <li><a href="/en/contact.htmltml" class="nav-link">Contact</a></li>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <ul class="nav-list" id="navList">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="videos.html" class="nav-link">Videos</a></li>
+            <li><a class="facebook-link nav-link" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+
+            <li class="lang-switch">
+                <span class="lang-option active">EN</span>
+                <span class="lang-divider">|</span>
+                <a href="../nl/over.html" class="lang-option">NL</a>
+            </li>
         </ul>
     </div>
 </nav>
 
-<!-- Global Footer -->
+<aside id="constructionBanner" class="announcement-banner" aria-label="Announcement">
+    <p>🚧 <strong>Pardon our dust!</strong> This website is currently under construction. Some links or features may not work as expected.</p>
+    <button id="dismissBanner" aria-label="Dismiss announcement">&times;</button>
+</aside>
+
+<main class="about-container">
+    <header class="about-header">
+        <h1>About Els</h1>
+        <p class="about-lead">An artistic exploration rooted in textiles, space, color, and human stories.</p>
+    </header>
+
+    <!-- Section 1 -->
+    <section class="about-section">
+        <div class="about-text">
+            <h2>Artistic Journey & Education</h2>
+            <p>Drawn to scraps of fabric even as a child, Renate Els Aerts was already building miniature houses out of textiles. During her later teacher training, there was only one day of the week she truly looked forward to: art education. As this was her elective subject, it offered her the opportunity to immerse herself further into visual arts. Recognizing her natural affinity for textiles, her teacher encouraged her to pursue that direction.</p>
+            <p>She went on to study textile art for several years at the Municipal Craft School of Antwerp, while also learning drawing and painting at various art academies. Independent workshops and private mentors provided her with essential technical foundations.</p>
+            <p>In 1992, chronic illness forced her to retire from teaching. However, a creative silver lining quickly emerged: her dedicated studio work.</p>
+        </div>
+        <div class="about-image-wrapper">
+            <img src="../images/renate-els-aerts-sculpting-in-her-studio.jpg" alt="Renate Els Aerts sculpting in her studio"/>
+        </div>
+    </section>
+
+    <!-- Section 2 (Reversed layout) -->
+    <section class="about-section reverse">
+        <div class="about-image-wrapper">
+            <img src="../images/renate-els-aerts-building-small-wooden-house.jpg" alt="Els constructing a wooden house sculpture outside"/>
+        </div>
+        <div class="about-text">
+            <h2>Evolution of Style & Materials</h2>
+            <p>By 1993, Els discovered a compelling dialogue between space, color, textiles, and paint. She began creating textile paintings where relief—plaiting, folds, and appliqués—complemented color. Over time, her compositions became more restrained, allowing the texture of the fabrics to take center stage. Embracing digital technology, she began incorporating computer prints directly into her textiles. Soon, her work stepped off the wall entirely, evolving into three-dimensional sculptures and light objects crafted with silk fibers, ropes, and mixed fabrics.</p>
+            <p>A fortuitous gift—a handloom passed along by a passerby needing space—ignited a new passion for installation art. She began weaving meters of fabric using diverse materials to construct houses, tents, and shelters. These spaces enclose internal worlds echoing thematic narratives, integrated with sound montages, video, and written word.</p>
+        </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="about-section">
+        <div class="about-text">
+            <h2>Collaborations & Projects</h2>
+            <p>Through Beyond Fashion, an Antwerp gallery and studio, Els connected with fashion and conceptual design under the brand label <em>streA</em>. Events such as "Black Sunday" and art box exhibitions led to her performance work "Firmin en Hortense". A project with the women's organization VESTA unlocked new thematic directions, leading her to create interactive street art installations.</p>
+            <p>In 2006, she began sharing a studio with her partner Kristof, an instrument builder. This period marked a return to painting, embedding photographs of her installations into wall panels. Collaborating with Autisme Centraal, she co-spearheaded 'Autistrade', a project where nearly one hundred individuals on the autism spectrum crafted small houses as self-portraits. In 2015, Els expanded her medium into ceramics and sculptural stoneware.</p>
+        </div>
+        <div class="about-image-wrapper">
+            <img src="../images/renate-els-aerts-textile-scarecrow.jpg" alt="Els with an outdoor interactive textile installation"/>
+        </div>
+    </section>
+
+    <!-- Section 4 (Exhibitions List) -->
+    <section class="about-section-full">
+        <h2>Exhibitions</h2>
+        <ul class="exhibitions-list">
+            <li class="exhibition-item"><span class="exhibition-year">2020</span><div class="exhibition-details">Fleeing Repeatedly <span>House of Compassion, Beguinage Church, Brussels</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2019</span><div class="exhibition-details">Gaandeweg (Along the Way) <span>Out of a Box, Antwerp</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2016</span><div class="exhibition-details">Refugee Installations <span>St. Paul’s Monastery Garden, Kalmthout Arboretum & AP University College</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2015</span><div class="exhibition-details">The World We Want to Inherit <span>In collaboration with HVV</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2015</span><div class="exhibition-details">Portraits of Antwerp-North Residents <span>Antwerp</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2014</span><div class="exhibition-details">Harvest Tower <span>In collaboration with Salto Humano, Food For Foodies & Sunshine Projects</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2013</span><div class="exhibition-details">Children's Book Illustration <span>For Katrien Berckmoes ("Sara wants a horse...")</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2013</span><div class="exhibition-details">House of Diversity & Babble Tower <span>De Coninckplein / Sound Montage i.s.m. Salto Humano</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2011</span><div class="exhibition-details">Hof De Bist Installation <span>Ekeren</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2010</span><div class="exhibition-details">Autistrade & Brickyard Art <span>Dr. Guislain Museum Ghent & Group Exhibition Utrecht</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2008</span><div class="exhibition-details">Houses on the Milky Way <span>15 installations across 13 locations in Antwerp Station District</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2007</span><div class="exhibition-details">1000 Women of the World <span>Exhibitions in Ostend, Brussels, and Antwerp</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2005</span><div class="exhibition-details">Mano Mundo & Women's Day <span>Installations in Diest & BOZAR Brussels</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2004</span><div class="exhibition-details">Firmin and Hortense & Artbox <span>Performances in Antwerp and Kortenberg</span></div></li>
+            <li class="exhibition-item"><span class="exhibition-year">2002</span><div class="exhibition-details">Woven Sound House <span>Solo Exhibition, Antwerp City Library</span></div></li>
+        </ul>
+    </section>
+</main>
+
 <footer class="global-footer">
     <div class="footer-content">
         <div class="footer-links">
             <div class="footer-col">
-                <div class="footer-col-title">Social Media</div>
+                <p class="footer-col-title">Social Media</p>
                 <ul>
-                    <li><a class="facebook-link">Facebook</a></li>
-                    <li><a class="instagram-link">Instagram</a></li>
+                    <li><a class="facebook-link" target="_blank" rel="noopener">Facebook</a></li>
+                    <li><a class="instagram-link" target="_blank" rel="noopener">Instagram</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Get to know me</div>
+                <p class="footer-col-title">Get to know me</p>
                 <ul>
-                    <li><a href="/en/about.html">About Els</a></li>
+                    <li><a href="about.html">About Els</a></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <div class="footer-col-title">Contact</div>
+                <p class="footer-col-title">Contact</p>
                 <ul>
-                    <li>Renate Els Aerts </li>
-                    <li>renateels@icloud.com </li>
-                    <li>+32 474 29 67 03</li>
+                    <li>Renate Els Aerts</li>
+                    <li><a href="mailto:renateels@icloud.com">renateels@icloud.com</a></li>
+                    <li><a href="tel:+32474296703">+32 474 29 67 03</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-disclaimer">
-            <p>
-                This website was created by <a id="akshat-link">Akshat</a> and <a id="manish-link">Manish</a>.
-            </p>
+            <p>&copy; Renate Els Aerts. Website created by <a class="akshat-linkedin-link" target="_blank">Akshat</a> and <a class="manish-linkedin-link" target="_blank">Manish</a>.</p>
         </div>
     </div>
 </footer>
