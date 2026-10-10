@@ -82,6 +82,62 @@
     flex-direction: column;
 }
 
+/* Story Card Image Container */
+.story-card-image {
+    position: relative;
+    margin: 0;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.story-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Hover Overlay Badge */
+.story-card-image::after,
+.doc-card::after {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background: rgba(0, 0, 0, 0.75);
+    color: #ffffff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+}
+
+.story-card-image::after {
+    z-index: 2;
+}
+
+/* Multi-language Hover Text */
+html[lang="nl"] .story-card-image::after,
+html[lang="nl"] .doc-card::after {
+    content: "🔍 Klik om te vergroten";
+}
+
+html[lang="en"] .story-card-image::after,
+html[lang="en"] .doc-card::after  {
+    content: "🔍 Click to enlarge";
+}
+
+/* Reveal Badge on Hover/Focus */
+.story-card:hover .story-card-image::after,
+.story-card-image:focus-visible::after,
+.doc-card:hover::after,
+.doc-card:focus-visible::after{
+    opacity: 1;
+}
+
 .story-card img {
     width: 100%;
     height: 280px;
@@ -148,33 +204,6 @@
     object-fit: cover;
     object-position: top;
     display: block;
-}
-
-.doc-card::after {
-    position: absolute;
-    bottom: 12px;
-    right: 12px;
-    background: rgba(0, 0, 0, 0.75);
-    color: #ffffff;
-    font-size: 12px;
-    padding: 4px 10px;
-    border-radius: 6px;
-    opacity: 0;
-    transition: opacity 0.2s ease;
-    pointer-events: none;
-}
-
-html[lang="nl"] .doc-card::after {
-    content: "🔍 Klik om te vergroten";
-}
-
-html[lang="en"] .doc-card::after {
-    content: "🔍 Click to enlarge";
-}
-
-.doc-card:hover::after,
-.doc-card:focus-visible::after {
-    opacity: 1;
 }
 
 /* Lightbox Modal Overlay */

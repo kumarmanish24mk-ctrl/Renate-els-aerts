@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 2. Dynamic Social & Credit Links Assignment
     const socialLinks = {
+        '.videos-link': "https://www.youtube.com/@renateelsaerts",
         '.facebook-link': "https://www.facebook.com/people/Els-Renate-Aerts/100063697140653/",
         '.instagram-link': "",
         '.akshat-linkedin-link': "https://www.linkedin.com/in/akshat-verma-319b33264/",

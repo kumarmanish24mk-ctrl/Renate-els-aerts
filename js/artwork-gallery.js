@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Find all gallery containers on the page
-    const galleryContainers = document.querySelectorAll('.docs-grid');
+    const galleryContainers = document.querySelectorAll('.docs-grid, .artwork-story-grid');
     if (galleryContainers.length === 0) return;
 
     // Detect language from <html> tag for accessible ARIA labels
@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Attach event listeners scoped to each individual gallery section
     galleryContainers.forEach(container => {
-        const sectionCards = Array.from(container.querySelectorAll('.doc-card'));
+        const sectionCards = Array.from(container.querySelectorAll('.doc-card, .story-card'));
 
         sectionCards.forEach((card, index) => {
             const img = card.querySelector('img');
