@@ -1,0 +1,163 @@
+/* -------------------------------------------------------------
+ 1. HERO SECTION
+ ------------------------------------------------------------- */
+.hero {
+    padding-top: 110px;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+.hero-eyebrow {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.12em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: clamp(40px, 8vw, 72px);
+    line-height: 1.05;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    margin-bottom: 32px;
+    background: linear-gradient(180deg, #ffffff 0%, #a1a1a6 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-media {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.hero-mockup {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    max-width: 100%;
+    background: radial-gradient(circle at center, #1f232a 0%, #050505 100%);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    padding: 36px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.8);
+}
+
+.mockup-content {
+    flex: 1 1 50%;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.mockup-text {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+    font-weight: 400;
+}
+
+.mockup-media {
+    flex: 1 1 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.fade-edge {
+    -webkit-mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+    mask-image: radial-gradient(circle at center, rgba(0,0,0,1) 50%, rgba(0,0,0,0) 100%);
+}
+
+/* -------------------------------------------------------------
+ 2. FEATURE GRID SECTION
+ ------------------------------------------------------------- */
+
+.main-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.features-section {
+    max-width: 1800px;
+    margin: 80px auto;
+    padding: 0 32px;
+}
+
+.section-heading {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 600;
+    letter-spacing: -0.003em;
+    margin-bottom: 40px;
+}
+
+/* Default for standard desktop (3 columns) */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 28px;
+    justify-items: center;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 28px;
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-link:hover .card {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.card-tag {
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--text-secondary);
+    letter-spacing: 0.08em;
+    transition: color 0.2s ease;
+    display: inline-block;
+}
+
+.card-link:hover .card-tag {
+    color: var(--text-primary);
+}
+
+.card-image {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* -------------------------------------------------------------
+ 3. RESPONSIVE BREAKPOINTS
+ ------------------------------------------------------------- */
+@media (max-width: 768px) {
+    .hero-mockup {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+}

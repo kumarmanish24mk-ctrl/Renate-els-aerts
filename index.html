@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Immediate fallback redirect if JavaScript is disabled -->
+    <meta http-equiv="refresh" content="0; url=/en/">
+    <title>Redirecting...</title>
+    <script>
+        // Checks the user's primary language preference cleanly
+        const userLang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+
+        // Redirects to /nl/ if Dutch is primary, otherwise defaults to /en/
+        window.location.href = userLang.toLowerCase().startsWith('nl') ? 'nl/' : 'en/';
+    </script>
+</head>
+<body></body>
+</html>

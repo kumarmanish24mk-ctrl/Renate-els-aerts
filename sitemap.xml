@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+    <!-- Core Pages - English -->
+    <url>
+        <loc>https://renate-els-aerts.be/en/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/about.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/about.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/over.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/videos.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/videos.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/videos.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/contact.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/contact.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/contact.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Core Pages - Dutch -->
+    <url>
+        <loc>https://renate-els-aerts.be/nl/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/over.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/about.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/over.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/videos.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/videos.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/videos.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/contact.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/contact.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/contact.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Portfolio Category Pages - English -->
+    <url>
+        <loc>https://renate-els-aerts.be/en/sculptures.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/sculptures.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/beelden.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/strange-birds.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/strange-birds.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vreemde-vogels.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/refugees.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/refugees.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vluchtelingen.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/after-the-flight.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/after-the-flight.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/na-de-vlucht.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/installations.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/installations.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/installaties.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/autistrade.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/autistrade.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/autistrade.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/performance.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/performance.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/performance.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/paintings.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/paintings.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/schilderijen.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/sound.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/sound.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/geluid.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/tower-of-babel.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/tower-of-babel.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/toren-van-babel.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/womens-day.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/womens-day.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vrouwendag.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/brickyard.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/brickyard.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/steenfabriek.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/christmas.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/christmas.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/kerst.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/hof-de-bist.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/hof-de-bist.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/hof-de-bist.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/hiwar.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/hiwar.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/hiwar.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/en/animations.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/animations.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/animaties.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Portfolio Category Pages - Dutch -->
+    <url>
+        <loc>https://renate-els-aerts.be/nl/beelden.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/sculptures.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/beelden.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/vreemde-vogels.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/strange-birds.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vreemde-vogels.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/vluchtelingen.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/refugees.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vluchtelingen.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/na-de-vlucht.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/after-the-flight.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/na-de-vlucht.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/installaties.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/installations.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/installaties.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/autistrade.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/autistrade.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/autistrade.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/performance.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/performance.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/performance.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/schilderijen.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/paintings.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/schilderijen.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/geluid.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/sound.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/geluid.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/toren-van-babel.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/tower-of-babel.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/toren-van-babel.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/vrouwendag.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/womens-day.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/vrouwendag.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/steenfabriek.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/brickyard.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/steenfabriek.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/kerst.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/christmas.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/kerst.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/hof-de-bist.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/hof-de-bist.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/hof-de-bist.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/hiwar.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/hiwar.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/hiwar.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://renate-els-aerts.be/nl/animaties.html</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://renate-els-aerts.be/en/animations.html"/>
+        <xhtml:link rel="alternate" hreflang="nl" href="https://renate-els-aerts.be/nl/animaties.html"/>
+        <lastmod>2026-08-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+</urlset>

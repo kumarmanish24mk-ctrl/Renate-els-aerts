@@ -1,0 +1,1 @@
+magick mogrify -format avif -quality 75 *.png *.jpg *.jpeg *.heic
